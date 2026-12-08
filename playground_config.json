@@ -1,0 +1,86 @@
+{
+  "schema": [
+    {
+      "name": "roundsPerGame",
+      "type": "number",
+      "label": "Rounds Per Game",
+      "default": 8,
+      "min": 4,
+      "max": 15,
+      "step": 1
+    },
+    {
+      "name": "startingLives",
+      "type": "number",
+      "label": "Starting Lives",
+      "default": 3,
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "name": "minPassSeconds",
+      "type": "number",
+      "label": "Min Drive Time (s)",
+      "default": 3.4,
+      "min": 2.5,
+      "max": 4.5,
+      "step": 0.1
+    },
+    {
+      "name": "maxPassSeconds",
+      "type": "number",
+      "label": "Max Drive Time (s)",
+      "default": 4.6,
+      "min": 3.5,
+      "max": 6.0,
+      "step": 0.1
+    },
+    {
+      "name": "pointsPerCorrect",
+      "type": "number",
+      "label": "Points Per Correct",
+      "default": 100,
+      "min": 50,
+      "max": 250,
+      "step": 25
+    },
+    {
+      "name": "streakBonusPoints",
+      "type": "number",
+      "label": "Streak Bonus Points",
+      "default": 25,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    {
+      "name": "defaultMusicVolume",
+      "type": "number",
+      "label": "Default Music Volume",
+      "default": 0.2,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "name": "defaultSfxVolume",
+      "type": "number",
+      "label": "Default SFX Volume",
+      "default": 0.65,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "values": {
+    "roundsPerGame": 8,
+    "startingLives": 3,
+    "minPassSeconds": 3.4,
+    "maxPassSeconds": 4.6,
+    "pointsPerCorrect": 100,
+    "streakBonusPoints": 25,
+    "defaultMusicVolume": 0.2,
+    "defaultSfxVolume": 0.65
+  }
+}

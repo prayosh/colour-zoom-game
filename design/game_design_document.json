@@ -1,0 +1,99 @@
+{
+  "title": "Color Zoom",
+  "language": [
+    "en"
+  ],
+  "hook": "Spot colors and remember fast",
+  "game_overview": "Spot moving 3D toys across 10 vibrant worlds, pick their exact color from three choices, and customize Mind-Sharpness pace and shade difficulty.",
+  "artstyle": "3d-cartoon",
+  "genre": "trivia",
+  "winning_condition": "Complete all 8 observation rounds before running out of 3 heart lives to earn a cheerful Victory celebration.",
+  "losing_condition": "Lose all 3 heart lives from incorrect color recall guesses.",
+  "player_mode": "single_player",
+  "supported_orientations": [
+    "portrait"
+  ],
+  "input_methods": [
+    "touch",
+    "mouse",
+    "keyboard"
+  ],
+  "score_options": {
+    "score_type": "points",
+    "score_order": "higher_is_better"
+  },
+  "low_end_device_support": false,
+  "mobile_playable": true,
+  "content_descriptors": [],
+  "controls": [
+    {
+      "input": "1 / 2 / 3 Keys / Touch: Tap Color Card",
+      "action": "Choose one of the 3 color options during the recall question."
+    },
+    {
+      "input": "Space / Enter / Touch: Tap Next Round",
+      "action": "Continue to the next 3D observation sequence after answer feedback."
+    },
+    {
+      "input": "Escape / P / Touch: Tap Menu",
+      "action": "Toggle the pause and audio settings overlay."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Touch Controls Plan",
+      "content": "No virtual pad is used. Players tap directly on large, rounded color choice cards, the Next Round button, and menu controls inside the portrait frame, while keyboard shortcuts (1, 2, 3, Space, Enter, Escape) remain active on every device.",
+      "summary": "Direct touch taps on large kid-friendly color cards with no virtual pad."
+    },
+    {
+      "title": "Design Pillars",
+      "content": "1. Portrait-First Toy Clarity: Framed specifically for vertical portrait screens so every moving 3D toy is crisp and unmistakable. 2. Dynamic Color Focus: Every round generates a fresh vehicle color and two clearly distinct distractors to sharpen visual memory. 3. Modular Extensibility: Clean scene registry architecture ready for additional 3D themes without rewriting core gameplay.",
+      "summary": "Core guiding principles for a joyful, focused kids 3D memory game."
+    },
+    {
+      "title": "Core Loop",
+      "content": "Choose optional Mind-Sharpness difficulty on the Start Screen -> Randomly enter one of 10 bright 3D scenes (never repeating the immediately preceding scene) -> Watch a dynamically colored 3D moving subject (with optional small passing distractor objects) across Easy, Medium, or Sharp pace -> Transition cleanly to a 3-option color recall prompt (Standard distinct colors or Sharp Eye closer shades) -> Receive immediate right/wrong feedback, update score, streak, and lives -> Tap Next Round until completing all 8 rounds for Victory or losing all 3 lives for Game Over.",
+      "summary": "Observe a timed 3D scene across 10 themes, recall the exact color, build streaks, and advance."
+    },
+    {
+      "title": "Core Mechanics",
+      "content": "1. Dynamic Color Engine: Samples a vibrant scene-contrasting target color and pairs either 2 distinct colors (Standard) or 2 closer shades (Sharp Eye, e.g. teal vs. blue or orange vs. coral). 2. Mind-Sharpness Difficulty Settings: Auto-persisted Start Screen selector for Observation Pace (Easy 4.5-5s, Medium 3.5-4s, Sharp 2.5-3s), Color Challenge (Standard vs. Sharp Eye), and Extra Focus Distractors toggle (spawns 1-2 small passing background elements of different colors). 3. Three-Option Recall & Streak Scoring: Base points plus streak bonuses. 4. Modular 10-Scene Registry: All 10 themes rotate cleanly with no back-to-back repeats.",
+      "summary": "Dynamic color engine, Mind-Sharpness difficulty settings, 3-option recall, and 10-scene registry."
+    },
+    {
+      "title": "3D Camera & Movement Alignment",
+      "content": "3D Coordinate System: Standard Three.js right-handed space (+Y Up, +X Right, -Z Forward into the scene). Camera Perspective: Fixed elevated 3/4 portrait camera with gentle idle breathing, FOV tuned for vertical framing so the entire road corridor and passing vehicle remain centered and readable. Asset Orientation & Movement: Road spans along the X axis; vehicles face their travel direction (+X or -X), animate kinematically with spinning wheels and bouncy chassis bobbing, and rest cleanly at Y=0 on the road surface.",
+      "summary": "Elevated portrait 3D diorama camera with clean coordinate and ground alignment."
+    },
+    {
+      "title": "3D Scene & Environment Structure",
+      "content": "Active 10-Scene Roster: (1) Road & Vehicles (car, bus, truck); (2) Garden & Flying Friends (butterfly, bird); (3) Toy Train & Tracks (engine, carriage); (4) Sky Balloons & Kites (hot-air balloon, party balloon, kite); (5) Ocean & Sea Creatures (fish, crab, submarine); (6) Bakery & Sweet Treats (cupcake, ice-cream cone, donut); (7) Space & Rockets (rocket ship, flying saucer, space rover); (8) Jungle Safari & Friends (flying parrot, walking elephant, turtle); (9) Fruit & Juice Stall (fruit bowl, smoothie cup with straw, oversized fruit piece); (10) Music & Party Stage (guitar, drum with bouncing drumsticks, wrapped gift box). Safe Color Contrast: Every scene excludes low-contrast hues against its backdrop so kids can spot every target color fairly.",
+      "summary": "Complete 10-world modular 3D toy roster with background-safe color contrast and portrait HUD."
+    },
+    {
+      "title": "Fairness Tools",
+      "content": "Every vehicle remains clearly visible in the center of the portrait viewport during its 3 to 5 second pass with a soft visual countdown bar. Color options always display both a generous glossy color swatch and a clear text label, and distractors are chosen from distinct hue families to avoid unfair near-duplicates.",
+      "summary": "Clear observation window, labeled swatches, and perceptual distractor spacing."
+    },
+    {
+      "title": "Juice & Game Feel",
+      "content": "Animated Corner Companion: A compact, stylized explorer mascot perched cleanly in the upper-left corner (never obstructing the moving 3D object, answer cards, or score bar) with natural blinking, bouncy idle breathing, fading micro-speech bubbles, and dynamic reactions—waving Hi on start/session launch, leaning in with scanning eyes to Watch closely, hand-on-chin Thinking when choices appear, jumping with a thumbs-up Wow on right answers, clapping with floating sparkles for 3+ streak milestones and Victory, and a gentle encouraging Ohh head-shake on misses before smoothly returning to idle. 3D Feedback: Joyful 3D star/confetti particle bursts, showcase color reveal, and upbeat chimes.",
+      "summary": "Expressive animated corner explorer companion, celebratory 3D bursts, and playful audio cues."
+    },
+    {
+      "title": "Social Mechanics & Audience",
+      "content": "Built for kids developing color recognition, sustained attention, and short-term visual memory, featuring personal best streaks, star ratings, and upbeat replayability.",
+      "summary": "Single-player educational focus game designed for young children."
+    },
+    {
+      "title": "Accessibility",
+      "content": "All buttons use oversized rounded shapes with high-contrast text and icons. Every color swatch pairs visual color with its clear written name, supports keyboard 1/2/3 selection alongside touch/mouse, and provides instant audio mute controls.",
+      "summary": "Large kid-friendly tap targets, color labels, high contrast, and audio toggles."
+    },
+    {
+      "title": "Structural Integrity",
+      "content": "Strictly portrait-framed layout across desktop and mobile viewports: Start Overlay over the live sunny 3D diorama -> Active Observation Phase -> 3-Option Recall & Feedback Phase -> Pause/Settings Menu -> Victory or Game Over Summary with one-tap replay and score persistence.",
+      "summary": "Clean portrait state machine from Start overlay to Victory/Game Over summaries."
+    }
+  ]
+}
