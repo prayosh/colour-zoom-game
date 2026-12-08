@@ -1,5 +1,9 @@
 import {createRoot} from 'react-dom/client';
+import {registerSW} from 'virtual:pwa-register';
+import './index.css';
 import App from './App';
+
+registerSW({immediate: true});
 
 // Self-contained in immutable index.tsx so LLM edits to input.ts cannot break
 // entrypoint imports or drop protection for @react-three/drei PointerLockControls.

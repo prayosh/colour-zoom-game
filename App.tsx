@@ -17,6 +17,8 @@ import {
   type CompanionMood,
   CornerCompanion,
 } from './components/CornerCompanion';
+import {OfflineIndicator} from './components/OfflineIndicator';
+import {PWAInstallButton} from './components/PWAInstallButton';
 import {getConfig, THEME} from './constants';
 import {Game} from './Game';
 import {createInitialInputSnapshot, type InputSnapshot} from './input';
@@ -921,6 +923,9 @@ export default function App() {
                 </button>
               </div>
 
+              {/* In-App PWA Install Prompt (auto-hidden when standalone) */}
+              <PWAInstallButton />
+
               {/* Active Difficulty & 10-World Summary Pills */}
               <div className="flex flex-wrap items-center justify-center gap-1.5 [@media(max-height:450px)]:hidden">
                 <span className="text-[11px] font-bold text-violet-800 bg-violet-50 border border-violet-200 rounded-full px-2.5 py-0.5">
@@ -1407,6 +1412,8 @@ export default function App() {
           </div>
         </MenuOverlay>
       )}
+
+      <OfflineIndicator />
     </div>
   );
 }
